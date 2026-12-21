@@ -11,4 +11,4 @@ pairs_with: [test-driven-development, finishing-a-development-branch]
 source:
   repo: addyosmani/agent-skills
   path: skills/ci-cd-and-automation
-  ref: a05781556f8999e42ad884500053804720b4e568
+  ref: deeae49a1f83a8082a692c16ba62687f32e9d3bd

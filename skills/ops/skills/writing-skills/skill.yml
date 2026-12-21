@@ -11,4 +11,4 @@ pairs_with: [skill-creator]
 source:
   repo: obra/superpowers
   path: skills/writing-skills
-  ref: 2ce8aa15d05bd57213e6f746f953aafb7ded7a8b
+  ref: 522986dabe61efd8bee711a6ffe30df679cf6195

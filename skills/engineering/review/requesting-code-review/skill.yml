@@ -11,4 +11,4 @@ pairs_with: [receiving-code-review, subagent-driven-development, finishing-a-dev
 source:
   repo: obra/superpowers
   path: skills/requesting-code-review
-  ref: bb92a77741419a4ab5f06e711a283343f1ada0c3
+  ref: 522986dabe61efd8bee711a6ffe30df679cf6195

@@ -11,4 +11,4 @@ pairs_with: [brainstorming, subagent-driven-development, using-git-worktrees, te
 source:
   repo: obra/superpowers
   path: skills/writing-plans
-  ref: 8ca22dba9a94f28898bbce59f2537ff4d87c747d
+  ref: 522986dabe61efd8bee711a6ffe30df679cf6195

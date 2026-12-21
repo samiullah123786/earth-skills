@@ -11,4 +11,4 @@ pairs_with: [finishing-a-development-branch, subagent-driven-development, writin
 source:
   repo: obra/superpowers
   path: skills/using-git-worktrees
-  ref: bc868020bbcec32bbaf9d6b51fa0538dba0b487f
+  ref: 522986dabe61efd8bee711a6ffe30df679cf6195

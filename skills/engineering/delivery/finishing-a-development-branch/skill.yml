@@ -11,4 +11,4 @@ pairs_with: [using-git-worktrees, verification-before-completion, requesting-cod
 source:
   repo: obra/superpowers
   path: skills/finishing-a-development-branch
-  ref: b36e0829c6d0140e93cfef2ca599b1b07d4a7797
+  ref: 522986dabe61efd8bee711a6ffe30df679cf6195
